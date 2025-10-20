@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PETALO - Florería</title>
+  <link rel="icon" type="image.png" href="../../assets/img/favicon.png">
+  <link rel="stylesheet" href="/src/styles/index.css">
+  <script defer src="/src/scripts/index.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo"><a href="index.html">PETALO</a></h1>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#servicios">Nuestros servicios</a></li>
+        <li><a href="#contacto">Contactanos</a></li>
+      </ul>
+
+      <!-- botón Ir a la tienda -->
+      <a href="/src/html/tienda.html" id="shop-btn" class="btn shop-btn">Ir a la tienda</a>
+
+
+      <!-- carrito junto a Contacto -->
+      <button id="cart-icon" class="cart-icon" aria-label="Abrir carrito">
+        <span class="cart-emoji">🛒</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+
+      <!-- hamburgesa para mobile -->
+      <button id="burger" class="burger" aria-label="Abrir menú">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+
+      <!-- menu movil desplegable pequeño -->
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="#">Inicio</a>
+        <a href="#servicios">Nuestros servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#" id="mobile-cart-link">Carrito</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>¡ALEGRÍA EN CADA PÉTALO!</h2>
+      <p>Envíos gratis a partir de compras mayores a $5000</p>
+      <a href="/src/html/tienda.html" id="shop-btn" class="btn shop-btn">Ir a la tienda</a>
+
+    </section>
+
+    <section id="servicios" class="servicios">
+      <h3>Nuestros servicios</h3>
+      <div class="cards">
+        <article class="card">
+          <img src="/assets/img/floreseventos.jpg" alt="Flores para eventos" class="card-img">
+          <h4 class="card-title">Venta de flores para eventos</h4>
+          <p>Con la compra de una gran cantidad de flores para decorar eventos, se hace un descuento del 10% y el envío es gratis.</p>
+        </article>
+
+        <article class="card">
+          <img src="/assets/img/ramosperson.jpg" alt="Ramos personalizados" class="card-img">
+          <h4 class="card-title">Venta de ramos personalizados</h4>
+          <p>Ofrecemos ramos personalizados. El cliente elige estilo, flores y dedicatoria.</p>
+        </article>
+
+        <article class="card">
+          <img src="/assets/img/plantasmuchas.jpg" alt="Plantas florales" class="card-img">
+          <h4 class="card-title">Venta de plantas florales</h4>
+          <p>Gran variedad de plantas con flores hermosas y cuidados profesionales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="productos" class="productos">
+      <h3>Mirá lo más popular</h3>
+      <div class="productos-grid">
+        <!-- cada producto tiene data-price con precio en pesos argentinos -->
+        <article class="producto" data-price="2500">
+          <img src="/assets/img/plantassuculentas.jpg" alt="Suculentas rosas" class="product-img">
+          <div class="info">
+            <p class="product-title">Suculentas rosas</p>
+            <div class="product-meta">
+              <span class="price">$2.500</span>
+              <button class="add-cart">Añadir al carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-price="3200">
+          <img src="/assets/img/ramobluecito.jpg" alt="Ramo de orquídeas azules" class="product-img">
+          <div class="info">
+            <p class="product-title">Ramo de orquídeas azules</p>
+            <div class="product-meta">
+              <span class="price">$3.200</span>
+              <button class="add-cart">Añadir al carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-price="4200">
+          <img src="/assets/img/arcobig.jpg" alt="Arco gigante de flores" class="product-img">
+          <div class="info">
+            <p class="product-title">Arco gigante de flores</p>
+            <div class="product-meta">
+              <span class="price">$4.200</span>
+              <button class="add-cart">Añadir al carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto" data-price="1800">
+          <img src="/assets/img/ramogira.jpg" alt="Ramo de girasoles" class="product-img">
+          <div class="info">
+            <p class="product-title">Ramo de girasoles</p>
+            <div class="product-meta">
+              <span class="price">$1.800</span>
+              <button class="add-cart">Añadir al carrito</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h3>Contacto</h3>
+      <p>Dirección: Avenida los girasoles al 230, SubaUy, Buenos Aires</p>
+      <p>Síguenos: <a href= "https://www.facebook.com/profile.php?id=100064002332121">Facebook</a> | <a href= "https://www.instagram.com/floreriaavellaneda/?hl=es">Instagram</a></p>
+    </section>
+  </main>
+
+  <!-- Modal carrito (único, centrado) -->
+  <div id="cart-modal" class="cart-modal" aria-hidden="true">
+    <div class="cart-content" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <button id="close-cart" class="close-cart" aria-label="Cerrar carrito">&times;</button>
+      <h2 id="cart-title">Tu carrito</h2>
+
+      <ul id="cart-items" class="cart-items">
+        <li class="empty-msg">Tu carrito está vacío 🌸</li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <strong id="cart-total">$0</strong>
+        </div>
+        <div class="cart-actions">
+          <button id="clear-cart" class="clear-cart">Vaciar carrito</button>
+          <button id="checkout" class="checkout-btn">Pagar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© PETALO • Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>

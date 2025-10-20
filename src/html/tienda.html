@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PETALO - Tienda</title>
+
+    <link rel="stylesheet" href="/src/styles/tienda.css">
+    <script defer src="/src/scripts/tienda.js"></script>
+</head>
+
+<body>
+    <!-- ==== HEADER (igual que index) ==== -->
+    <header class="header">
+        <h1 class="logo">PETALO</h1>
+
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="/src/html/index.html">Inicio</a></li>
+                <li><a href="index.html#servicios">Nuestros servicios</a></li>
+                <li><a href="/src/scripts/tienda.js">Tienda</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+
+            <button id="shop-btn" class="btn shop-btn">Catálogo</button>
+
+            <button id="cart-icon" class="cart-icon" aria-label="Abrir carrito">
+                <span class="cart-emoji">🛒</span>
+                <span id="cart-count" class="cart-count">0</span>
+            </button>
+
+            <button id="burger" class="burger" aria-label="Abrir menú">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <div id="mobile-menu" class="mobile-menu">
+                <a href="/src/html/index.html">Inicio</a>
+                <a href="index.html#servicios">Nuestros servicios</a>
+                <a href="/src/html/tienda.html">Tienda</a>
+                <a href="index.html#contacto">Contacto</a>
+                <a href="/src/scripts/tienda.js" id="mobile-cart-link">Carrito</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ====== CATALOGO / PESTAÑAS ====== -->
+    <main class="catalogo">
+        <section class="catalog-header">
+            <h2>Catálogo completo</h2>
+            <p>Seleccioná una categoría para ver nuestros productos</p>
+
+            <div class="tabs" role="tablist" aria-label="Categorias">
+                <button class="tab active" data-tab="bodas" role="tab" aria-selected="true">Bodas</button>
+                <button class="tab" data-tab="ramos" role="tab">Ramos</button>
+                <button class="tab" data-tab="funeral" role="tab">Funeral</button>
+                <button class="tab" data-tab="plantas" role="tab">Plantas</button>
+            </div>
+        </section>
+
+        <!-- contenedores de pestañas -->
+        <section id="productos" class="tabs-content">
+
+            <!-- RAMOS -->
+            <div class="tab-panel" data-panel="ramos">
+                <div class="grid">
+                    <article class="producto" data-category="ramos" data-price="7500">
+                        <img src="/assets/img/ramobluecito.jpg" alt="Ramo Elise" class="product-img">
+                        <h4 class="product-title">Ramo Elise</h4>
+                        <div class="product-meta">
+                            <span class="price">$7.500</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="12000">
+                        <img src="/assets/img/ramogira.jpg" alt="Centro Luna" class="product-img">
+                        <h4 class="product-title">Ramo Girasoles</h4>
+                        <div class="product-meta">
+                            <span class="price">$12.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramoblue.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Sky</h4>
+                        <div class="product-meta">
+                            <span class="price">$9.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramorojo.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Cintia</h4>
+                        <div class="product-meta">
+                            <span class="price">$9.600</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramorosa.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Beige</h4>
+                        <div class="product-meta">
+                            <span class="price">$12.400</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramotulipanes.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Bluenti</h4>
+                        <div class="product-meta">
+                            <span class="price">$14.700</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramox.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Patagonia</h4>
+                        <div class="product-meta">
+                            <span class="price">$20.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+
+
+                    <article class="producto" data-category="ramo" data-price="9000">
+                        <img src="/assets/img/ramoflorbrown.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo LLuvia</h4>
+                        <div class="product-meta">
+                            <span class="price">$9.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramo" data-price="9000">
+                        <img src="/assets/img/ramoflorsolitablanca.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Solini</h4>
+                        <div class="product-meta">
+                            <span class="price">$4.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramopurple.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Tulini</h4>
+                        <div class="product-meta">
+                            <span class="price">$14.460</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramoflorsolita.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Red Solini</h4>
+                        <div class="product-meta">
+                            <span class="price">$2.500</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="ramos" data-price="9000">
+                        <img src="/assets/img/ramosperson.jpg" alt="Arco Rosas" class="product-img">
+                        <h4 class="product-title">Ramo Bettinii</h4>
+                        <div class="product-meta">
+                            <span class="price">$9.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+
+
+
+                </div>
+            </div>
+
+            <!-- BODA -->
+            <div class="tab-panel" data-panel="bodas" hidden>
+                <div class="grid">
+                    <article class="producto" data-category="bodas" data-price="2500">
+                        <img src="/assets/img/boda1 (1).jpg" alt="Rosas Rojas" class="product-img">
+                        <h4 class="product-title">Ramo Cletus</h4>
+                        <div class="product-meta">
+                            <span class="price">$32.500</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="bodas" data-price="3200">
+                        <img src="/assets/img/boda1 (2).jpg" alt="Mix Vintage" class="product-img">
+                        <h4 class="product-title">Ramo Cody</h4>
+                        <div class="product-meta">
+                            <span class="price">$33.200</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="bodas" data-price="1800">
+                        <img src="/assets/img/boda1 (3).jpg" alt="Girasoles" class="product-img">
+                        <h4 class="product-title">Ramo Lauren</h4>
+                        <div class="product-meta">
+                            <span class="price">$22.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="bodas" data-price="1800">
+                        <img src="/assets/img/boda1 (4).jpg" alt="Girasoles" class="product-img">
+                        <h4 class="product-title">Ramo Zoe</h4>
+                        <div class="product-meta">
+                            <span class="price">$31.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="bodas" data-price="1800">
+                        <img src="/assets/img/boda1 (5).jpg" alt="Girasoles" class="product-img">
+                        <h4 class="product-title">Ramo Bandi</h4>
+                        <div class="product-meta">
+                            <span class="price">$33.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- FUNERAL -->
+            <div class="tab-panel" data-panel="funeral" hidden>
+                <div class="grid">
+                    <article class="producto" data-category="funeral" data-price="5300">
+                        <img src="/assets/img/fun  (1).jpg" alt="Lirios Blancos" class="product-img">
+                        <h4 class="product-title">Lirios Blancos</h4>
+                        <div class="product-meta">
+                            <span class="price">$5.300</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="funeral" data-price="6800">
+                        <img src="/assets/img/fun  (2).jpg" alt="Corona Clásica" class="product-img">
+                        <h4 class="product-title">Corona Clásica</h4>
+                        <div class="product-meta">
+                            <span class="price">$62.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="funeral" data-price="4200">
+                        <img src="/assets/img/fun  (3).jpg" alt="Centro Sereno" class="product-img">
+                        <h4 class="product-title">Centro Sereno</h4>
+                        <div class="product-meta">
+                            <span class="price">$42.200</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="funeral" data-price="5300">
+                        <img src="/assets/img/fun (4).jpg" alt="Lirios Blancos" class="product-img">
+                        <h4 class="product-title">Petisuis</h4>
+                        <div class="product-meta">
+                            <span class="price">$51.300</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="funeral" data-price="5300">
+                        <img src="/assets/img/fun  (5).jpg" alt="Lirios Blancos" class="product-img">
+                        <h4 class="product-title">Lirios Blancos</h4>
+                        <div class="product-meta">
+                            <span class="price">$53.300</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="funeral" data-price="5300">
+                        <img src="/assets/img/fun  (6).jpg" alt="Lirios Blancos" class="product-img">
+                        <h4 class="product-title">Peitsuis 2</h4>
+                        <div class="product-meta">
+                            <span class="price">$51.300</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- PLANTAS -->
+            <div class="tab-panel" data-panel="plantas" hidden>
+                <div class="grid">
+                    <article class="producto" data-category="plantas" data-price="9000">
+                        <img src="/assets/img/plan1.jpg" alt="planta tacnolia" class="product-img">
+                        <h4 class="product-title">Planta Macnolia</h4>
+                        <div class="product-meta">
+                            <span class="price">$5.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="plantas" data-price="9000">
+                        <img src="/assets/img/plan2.jpg" alt="planta tiziana" class="product-img">
+                        <h4 class="product-title">Planta Tiziana</h4>
+                        <div class="product-meta">
+                            <span class="price">$5.800</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="plantas" data-price="9000">
+                        <img src="/assets/img/plan3.jpg" alt="planta maribel" class="product-img">
+                        <h4 class="product-title">Planta Maribel</h4>
+                        <div class="product-meta">
+                            <span class="price">$4.000</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="plantas" data-price="3400">
+                        <img src="/assets/img/plan4.jpg" alt="planta vivi" class="product-img">
+                        <h4 class="product-title">Planta Vivi</h4>
+                        <div class="product-meta">
+                            <span class="price">$5.400</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+
+                    <article class="producto" data-category="plantas" data-price="1500">
+                        <img src="/assets/img/plan5.jpg" alt="planta lulu" class="product-img">
+                        <h4 class="product-title">Planta Lulu</h4>
+                        <div class="product-meta">
+                            <span class="price">$9.500</span>
+                            <button class="add-cart">Añadir al carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <!-- ==== MODAL DEL CARRITO (compartido) ==== -->
+    <div id="cart-modal" class="cart-modal" aria-hidden="true">
+        <div class="cart-content" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+            <button id="close-cart" class="close-cart" aria-label="Cerrar carrito">&times;</button>
+            <h2 id="cart-title">Tu carrito</h2>
+
+            <ul id="cart-items" class="cart-items">
+                <li class="empty-msg">Tu carrito está vacío 🌸</li>
+            </ul>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <strong id="cart-total">$0</strong>
+                </div>
+                <div class="cart-actions">
+                    <button id="clear-cart" class="clear-cart">Vaciar carrito</button>
+                    <button id="checkout" class="checkout-btn">Pagar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© PETALO • Todos los derechos reservados</p>
+    </footer>
+</body>
+
+</html>
